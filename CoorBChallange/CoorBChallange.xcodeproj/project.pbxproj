@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A0DA6DFA2EEA04EF0047FB5F /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = A0DA6DF92EEA04EF0047FB5F /* Data */; };
+		A0DA6DFC2EEA04F30047FB5F /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = A0DA6DFB2EEA04F30047FB5F /* Domain */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A0DA6DD52EE9F3C70047FB5F /* CoorBChallange.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoorBChallange.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A0DA6DFC2EEA04F30047FB5F /* Domain in Frameworks */,
+				A0DA6DFA2EEA04EF0047FB5F /* Data in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +40,7 @@
 			isa = PBXGroup;
 			children = (
 				A0DA6DD72EE9F3C70047FB5F /* CoorBChallange */,
+				A0DA6DF82EEA04EF0047FB5F /* Frameworks */,
 				A0DA6DD62EE9F3C70047FB5F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +51,13 @@
 				A0DA6DD52EE9F3C70047FB5F /* CoorBChallange.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A0DA6DF82EEA04EF0047FB5F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +80,8 @@
 			);
 			name = CoorBChallange;
 			packageProductDependencies = (
+				A0DA6DF92EEA04EF0047FB5F /* Data */,
+				A0DA6DFB2EEA04F30047FB5F /* Domain */,
 			);
 			productName = CoorBChallange;
 			productReference = A0DA6DD52EE9F3C70047FB5F /* CoorBChallange.app */;
@@ -320,6 +337,17 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A0DA6DF92EEA04EF0047FB5F /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Data;
+		};
+		A0DA6DFB2EEA04F30047FB5F /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A0DA6DCD2EE9F3C70047FB5F /* Project object */;
 }
