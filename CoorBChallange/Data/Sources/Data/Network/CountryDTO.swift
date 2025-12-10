@@ -6,16 +6,16 @@
 //
 
 public struct CountryDTO: Decodable, Sendable {
-    let name: CountryNameDTO
-    let capital: [String]
-    let currencies: [String: Currency]
+    let name: CountryNameDTO?
+    let capital: [String]?
+    let currencies: [String: Currency]?
 }
 
 public struct CountryNameDTO: Decodable, Sendable {
-    let common, official: String
+    let common, official: String?
 }
 
 public struct Currency: Decodable, Sendable {
-    let symbol: String
-    let name: String
+    let symbol: String?
+    let name: String?
 }

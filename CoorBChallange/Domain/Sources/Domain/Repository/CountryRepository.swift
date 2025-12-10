@@ -6,5 +6,5 @@
 //
 
 public protocol CountryRepository: Sendable {
-    func findCountry(by name: String) async throws -> CountryEntity
+    func findCountry(by countryName: String) async throws -> CountryEntity
 }
