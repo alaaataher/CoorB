@@ -6,12 +6,15 @@
 //
 
 import SwiftUI
+import Presentation
 
 @main
 struct CoorBChallangeApp: App {
+    private let container = CoorBContainer()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CountryListView(container: container, viewModel: container.makeCountryListViewModel())
         }
     }
 }

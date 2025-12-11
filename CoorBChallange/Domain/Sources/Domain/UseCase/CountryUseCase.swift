@@ -6,7 +6,7 @@
 //
 
 public protocol CountryUseCaseType: Sendable {
-    func getFindCountry(by name: String) async throws -> CountryEntity
+    func findCountry(by name: String) async throws -> CountryEntity
 }
 
 public struct CountryUseCase: CountryUseCaseType {
@@ -17,7 +17,7 @@ public struct CountryUseCase: CountryUseCaseType {
         self.repository = repository
     }
 
-    public func getFindCountry(by name: String) async throws -> CountryEntity {
+    public func findCountry(by name: String) async throws -> CountryEntity {
         try await repository.findCountry(by: name)
     }
 }

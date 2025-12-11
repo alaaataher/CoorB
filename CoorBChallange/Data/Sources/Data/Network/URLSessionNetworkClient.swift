@@ -32,6 +32,8 @@ extension URLSessionNetworkClient: NetworkClientType {
                 }
             }
             throw ApiError.badRequest
+        } catch let apiError as ApiError {
+            throw apiError
         } catch {
             throw ApiError.other(message: error.localizedDescription)
         }

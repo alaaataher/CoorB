@@ -13,7 +13,7 @@ extension ApiError {
         case .unableToDecode:
             return .errorParsing
         case .invalidResponse, .badRequest:
-            return .somethingWentWrong
+            return .noCountryFound
         case .other(let message):
             return .other(message: message)
         }

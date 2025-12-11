@@ -13,3 +13,18 @@ public enum CountryError: Error, Sendable {
     case somethingWentWrong
     case errorParsing
 }
+
+extension CountryError: LocalizedError {
+    public var errorDescription: String? {
+        switch self {
+        case .other(let message):
+            return message
+        case .noCountryFound:
+            return "No country found with the provided name."
+        case .somethingWentWrong:
+            return "Something went wrong. Please try again later."
+        case .errorParsing:
+            return "Error parsing the country data."
+        }
+    }
+}

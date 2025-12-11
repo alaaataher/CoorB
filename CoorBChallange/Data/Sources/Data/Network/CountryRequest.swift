@@ -13,7 +13,6 @@ struct CountryRequest {
                              method: HTTPMethod = .get,
                              urlParameters: [String: String] = [:],
                              headers: [String: String] = [:]) -> URLRequest {
-        var urlParameters = urlParameters
         return URLRequestBuilder(baseUrl: Config.baseURL,
                                  path: path)
         .set(method: method)
