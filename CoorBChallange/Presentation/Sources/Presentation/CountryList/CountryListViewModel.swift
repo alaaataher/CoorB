@@ -10,8 +10,8 @@ import Domain
 @MainActor
 @Observable
 public final class CountryListViewModel {
-    var countries: [CountryUIModel] = []
-    var loadingState: LoadingState = .idle
+    public var countries: [CountryUIModel] = []
+    public var loadingState: LoadingState = .idle
     
     private let useCase: CountryUseCaseType
     

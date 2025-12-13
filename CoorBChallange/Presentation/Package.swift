@@ -26,7 +26,7 @@ let package = Package(
         ),
         .testTarget(
             name: "PresentationTests",
-            dependencies: ["Presentation"]
+            dependencies: ["Presentation", "Domain"]
         ),
     ]
 )

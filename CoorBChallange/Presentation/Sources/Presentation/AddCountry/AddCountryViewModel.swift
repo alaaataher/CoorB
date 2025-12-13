@@ -11,7 +11,7 @@ import Domain
 @MainActor
 @Observable
 public final class AddCountryViewModel {
-    var loadingState: LoadingState = .idle
+    public var loadingState: LoadingState = .idle
     
     private let useCase: CountryUseCaseType
     
@@ -19,7 +19,7 @@ public final class AddCountryViewModel {
         self.useCase = useCase
     }
     
-    func fetchCountry(by country: String,
+    public func fetchCountry(by country: String,
                       countries: [CountryUIModel]) async -> CountryUIModel? {
         if countries.contains(where: {$0.name.lowercased() == country.lowercased()}) {
             loadingState = .failure("Country already added")
