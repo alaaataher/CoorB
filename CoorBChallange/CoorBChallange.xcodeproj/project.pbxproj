@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A01C6AD22EEA163F0094C574 /* Presentation in Frameworks */ = {isa = PBXBuildFile; productRef = A01C6AD12EEA163F0094C574 /* Presentation */; };
+		A0DA6DFA2EEA04EF0047FB5F /* Data in Frameworks */ = {isa = PBXBuildFile; productRef = A0DA6DF92EEA04EF0047FB5F /* Data */; };
+		A0DA6DFC2EEA04F30047FB5F /* Domain in Frameworks */ = {isa = PBXBuildFile; productRef = A0DA6DFB2EEA04F30047FB5F /* Domain */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A0DA6DD52EE9F3C70047FB5F /* CoorBChallange.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoorBChallange.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +29,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A0DA6DFC2EEA04F30047FB5F /* Domain in Frameworks */,
+				A01C6AD22EEA163F0094C574 /* Presentation in Frameworks */,
+				A0DA6DFA2EEA04EF0047FB5F /* Data in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +42,7 @@
 			isa = PBXGroup;
 			children = (
 				A0DA6DD72EE9F3C70047FB5F /* CoorBChallange */,
+				A0DA6DF82EEA04EF0047FB5F /* Frameworks */,
 				A0DA6DD62EE9F3C70047FB5F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +53,13 @@
 				A0DA6DD52EE9F3C70047FB5F /* CoorBChallange.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A0DA6DF82EEA04EF0047FB5F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +82,9 @@
 			);
 			name = CoorBChallange;
 			packageProductDependencies = (
+				A0DA6DF92EEA04EF0047FB5F /* Data */,
+				A0DA6DFB2EEA04F30047FB5F /* Domain */,
+				A01C6AD12EEA163F0094C574 /* Presentation */,
 			);
 			productName = CoorBChallange;
 			productReference = A0DA6DD52EE9F3C70047FB5F /* CoorBChallange.app */;
@@ -253,6 +273,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We use your location to show relevant content.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -280,6 +301,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We use your location to show relevant content.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -320,6 +342,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A01C6AD12EEA163F0094C574 /* Presentation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Presentation;
+		};
+		A0DA6DF92EEA04EF0047FB5F /* Data */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Data;
+		};
+		A0DA6DFB2EEA04F30047FB5F /* Domain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Domain;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A0DA6DCD2EE9F3C70047FB5F /* Project object */;
 }
